@@ -1,0 +1,303 @@
+{
+  "correctness_checks": {
+    "kind": "validation_summary",
+    "basis_checks": {
+      "labels": [
+        "Encode",
+        "Undo encoding",
+        "Query",
+        "Encoding + query"
+      ],
+      "counter_keys": [
+        "encoder_basis_inputs",
+        "encoder_inverse_inputs",
+        "query_basis_inputs",
+        "raw_lifecycle_basis_inputs"
+      ],
+      "values": [
+        72612,
+        72612,
+        2807037,
+        2807037
+      ],
+      "x": 3.2,
+      "width": 4.1,
+      "maximum": 3000000,
+      "ticks": [
+        0,
+        1500000,
+        3000000
+      ],
+      "zero_based_axis": true
+    },
+    "phase_error": {
+      "scale": "log10",
+      "minimum": 1e-16,
+      "maximum": 1e-10,
+      "ticks": [
+        1e-16,
+        1e-14,
+        1e-12,
+        1e-10
+      ],
+      "x": 10.25,
+      "width": 5.1,
+      "y": -0.8,
+      "measured_error": 7.697770091263143e-15,
+      "tolerance": 1e-10,
+      "measured_x": 11.853410195524106,
+      "tolerance_x": 15.35
+    },
+    "coverage": {
+      "groups": 300,
+      "profiles": 4368,
+      "operation_rows": 8736,
+      "unit_tests": 187,
+      "unit_skips": 0,
+      "negative_campaign_mutations_detected": 7
+    },
+    "phase_runs": 12,
+    "amplitudes_compared": 384000,
+    "dense_qubit_cap": 20,
+    "deterministic_counts": true,
+    "phase_provenance": "evidence/exactness_plot_source.json"
+  },
+  "synthetic_qubits": {
+    "kind": "single_metric_comparison",
+    "labels": [
+      "RAW",
+      "Shared prefix",
+      "Repeated pairs",
+      "Affine",
+      "Combined (ours)"
+    ],
+    "values": [
+      162,
+      129,
+      146,
+      154,
+      127
+    ],
+    "title": "Peak qubits",
+    "x": 4.0,
+    "width": 8.2,
+    "maximum": 180,
+    "ticks": [
+      0,
+      90,
+      180
+    ],
+    "colors": [
+      "black!40",
+      "black!40",
+      "black!40",
+      "black!40",
+      "blue!65!black"
+    ],
+    "row_positions": [
+      -0.0,
+      -0.39,
+      -0.78,
+      -1.17,
+      -1.56
+    ],
+    "zero_based_axis": true,
+    "deterministic_counts": true,
+    "metric": "lifecycle_peak_qubits",
+    "source_experiment_index": 2,
+    "selected_methods": [
+      "RAW",
+      "PREFIX_R1_RESIDUAL",
+      "PAIR_FULL",
+      "GF2_ADDRESS_AFFINE",
+      "JOINT_R1_RESIDUAL"
+    ],
+    "selection_rule": "fewest total gates, then peak qubits, then stored data; within measured family"
+  },
+  "synthetic_gates": {
+    "kind": "single_metric_comparison",
+    "labels": [
+      "RAW",
+      "Shared prefix",
+      "Repeated pairs",
+      "Affine",
+      "Combined (ours)"
+    ],
+    "values": [
+      34755,
+      25472,
+      34027,
+      34763,
+      24130
+    ],
+    "title": "Total gates",
+    "x": 4.0,
+    "width": 8.2,
+    "maximum": 40000,
+    "ticks": [
+      0,
+      20000,
+      40000
+    ],
+    "colors": [
+      "black!40",
+      "black!40",
+      "black!40",
+      "black!40",
+      "blue!65!black"
+    ],
+    "row_positions": [
+      -0.0,
+      -0.39,
+      -0.78,
+      -1.17,
+      -1.56
+    ],
+    "zero_based_axis": true,
+    "deterministic_counts": true,
+    "metric": "lifecycle_gates",
+    "source_experiment_index": 2,
+    "selected_methods": [
+      "RAW",
+      "PREFIX_R1_RESIDUAL",
+      "PAIR_FULL",
+      "GF2_ADDRESS_AFFINE",
+      "JOINT_R1_RESIDUAL"
+    ],
+    "selection_rule": "fewest total gates, then peak qubits, then stored data; within measured family"
+  },
+  "real_qubits": {
+    "kind": "single_metric_comparison",
+    "labels": [
+      "Block 1 / RAW",
+      "Block 1 / Prefix encoding",
+      "Block 2 / RAW",
+      "Block 2 / Prefix encoding",
+      "Block 3 / RAW",
+      "Block 3 / Prefix encoding",
+      "Block 4 / RAW",
+      "Block 4 / Prefix encoding"
+    ],
+    "values": [
+      511,
+      365,
+      570,
+      514,
+      586,
+      530,
+      1064,
+      944
+    ],
+    "title": "Peak qubits",
+    "x": 4.0,
+    "width": 8.2,
+    "maximum": 1200,
+    "ticks": [
+      0,
+      600,
+      1200
+    ],
+    "colors": [
+      "black!55",
+      "white",
+      "black!55",
+      "white",
+      "black!55",
+      "white",
+      "black!55",
+      "white"
+    ],
+    "row_positions": [
+      -0.0,
+      -0.5,
+      -0.95,
+      -1.45,
+      -1.9,
+      -2.4,
+      -2.8499999999999996,
+      -3.3499999999999996
+    ],
+    "zero_based_axis": true,
+    "deterministic_counts": true,
+    "metric": "lifecycle_peak_qubits",
+    "source_experiment_index": 4,
+    "block_order": [
+      "0296.real_ptbxl.n8.w16.s1.l2.k1",
+      "0297.real_ptbxl.n8.w16.s1.l3.k2",
+      "0298.real_ptbxl.n8.w16.s1.l4.k2",
+      "0299.real_ptbxl.n16.w16.s1.l4.k2"
+    ],
+    "series": [
+      "RAW",
+      "Prefix encoding"
+    ],
+    "combined_encoding_measured": false
+  },
+  "real_gates": {
+    "kind": "single_metric_comparison",
+    "labels": [
+      "Block 1 / RAW",
+      "Block 1 / Prefix encoding",
+      "Block 2 / RAW",
+      "Block 2 / Prefix encoding",
+      "Block 3 / RAW",
+      "Block 3 / Prefix encoding",
+      "Block 4 / RAW",
+      "Block 4 / Prefix encoding"
+    ],
+    "values": [
+      252362,
+      143539,
+      348700,
+      348228,
+      382878,
+      382406,
+      1008370,
+      1007450
+    ],
+    "title": "Total gates",
+    "x": 4.0,
+    "width": 8.2,
+    "maximum": 1100000,
+    "ticks": [
+      0,
+      550000,
+      1100000
+    ],
+    "colors": [
+      "black!55",
+      "white",
+      "black!55",
+      "white",
+      "black!55",
+      "white",
+      "black!55",
+      "white"
+    ],
+    "row_positions": [
+      -0.0,
+      -0.5,
+      -0.95,
+      -1.45,
+      -1.9,
+      -2.4,
+      -2.8499999999999996,
+      -3.3499999999999996
+    ],
+    "zero_based_axis": true,
+    "deterministic_counts": true,
+    "metric": "lifecycle_gates",
+    "source_experiment_index": 4,
+    "block_order": [
+      "0296.real_ptbxl.n8.w16.s1.l2.k1",
+      "0297.real_ptbxl.n8.w16.s1.l3.k2",
+      "0298.real_ptbxl.n8.w16.s1.l4.k2",
+      "0299.real_ptbxl.n16.w16.s1.l4.k2"
+    ],
+    "series": [
+      "RAW",
+      "Prefix encoding"
+    ],
+    "combined_encoding_measured": false
+  }
+}
